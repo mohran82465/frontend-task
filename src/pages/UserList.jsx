@@ -136,7 +136,7 @@ const UserList = () => {
 
     return (
         <div className="min-h-screen bg-gray-950 text-white p-6">
-            <h1 className="text-3xl font-bold mb-6 text-center">User Directory</h1>
+            <h1 className="text-3xl font-bold mb-6 text-center">User Management Dashboard</h1>
 
             <div className="flex justify-center mb-6">
                 <div class="flex items-center gap-2 border border-indigo-200 rounded-full px-3 py-1 text-sm text-indigo-600 bg-red-50">
